@@ -1,0 +1,525 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f8f7fc;
+  color: #292638;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 45px 65px;
+}
+
+/* CABEÇALHO */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 38px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #ebe7f2;
+}
+
+.welcome {
+  color: #9474c6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.topbar h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 10px 0 7px;
+  color: #30283e;
+}
+
+.topbar p,
+.library-header p {
+  color: #9691a1;
+  font-size: 14px;
+}
+
+.add-button {
+  background: #8061b2;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 11px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: 0.2s;
+  box-shadow: 0 5px 14px #8061b226;
+}
+
+.add-button:hover {
+  background: #6d509e;
+  transform: translateY(-2px);
+}
+
+/* ESTATÍSTICAS */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 50px;
+}
+
+.stat-card {
+  background: white;
+  padding: 26px;
+  border-radius: 17px;
+  border: 1px solid #eeeaf4;
+  box-shadow: 0 5px 20px #29243c08;
+  transition: 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #29243c10;
+}
+
+.stat-card span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background: #f1eafb;
+  border-radius: 13px;
+  font-size: 22px;
+}
+
+.stat-card p {
+  color: #9691a1;
+  font-size: 13px;
+  margin: 17px 0 5px;
+}
+
+.stat-card h2 {
+  font-size: 32px;
+  color: #30283e;
+  font-weight: 800;
+}
+
+/* BIBLIOTECA */
+
+.library {
+  width: 100%;
+}
+
+.library-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.library-header h2 {
+  font-size: 22px;
+  margin-bottom: 6px;
+  color: #30283e;
+}
+
+.library-header input {
+  width: 290px;
+  padding: 13px 16px;
+  border: 1px solid #e9e4f0;
+  border-radius: 11px;
+  outline: none;
+  background: white;
+  color: #292638;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.library-header input::placeholder {
+  color: #aaa4b3;
+  opacity: 1;
+}
+
+.library-header input:focus {
+  border-color: #8061b2;
+  box-shadow: 0 0 0 3px #8061b21a;
+}
+
+/* CARDS DOS LIVROS */
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.book-card {
+  background: white;
+  border: 1px solid #eeeaf4;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px #29243c08;
+  transition: 0.25s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #29243c12;
+}
+
+.book-cover {
+  height: 180px;
+  background: linear-gradient(135deg, #eee6fa, #d6c4ef);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #604a80;
+}
+
+.book-cover span {
+  font-size: 48px;
+}
+
+.book-cover small {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.book-info {
+  padding: 22px;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.status.reading {
+  background: #eee7fc;
+  color: #7955ae;
+}
+
+.status.finished {
+  background: #e2f4e9;
+  color: #398052;
+}
+
+.status.want {
+  background: #fff1df;
+  color: #ad7736;
+}
+
+.book-info h3 {
+  font-size: 17px;
+  margin: 14px 0 6px;
+  color: #30283e;
+}
+
+.book-info p {
+  color: #898594;
+  font-size: 13px;
+  margin-bottom: 13px;
+}
+
+.book-info > small {
+  color: #9691a1;
+  font-size: 12px;
+}
+
+.delete-button {
+  display: block;
+  border: none;
+  background: #fff1f2;
+  color: #b75c65;
+  font-weight: 700;
+  font-size: 12px;
+  margin-top: 20px;
+  padding: 9px 13px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.delete-button:hover {
+  background: #ffe0e3;
+}
+
+/* FORMULÁRIO */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: #211c2c99;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+.book-form {
+  background: white;
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 15px 50px #211c2c25;
+}
+
+.book-form h2 {
+  color: #30283e;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.book-form input,
+.book-form select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e8e4ed;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  color: #292638;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.book-form input::placeholder {
+  color: #aaa4b3;
+  opacity: 1;
+}
+
+.book-form input:focus,
+.book-form select:focus {
+  border-color: #8061b2;
+  box-shadow: 0 0 0 3px #8061b21a;
+}
+
+.book-form select {
+  cursor: pointer;
+}
+
+.book-form select option {
+  color: #292638;
+  background: white;
+}
+
+.book-form .add-button {
+  margin-top: 8px;
+}
+
+.cancel-button {
+  border: none;
+  background: transparent;
+  padding: 10px;
+  color: #898594;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.cancel-button:hover {
+  color: #8061b2;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+  .main-content {
+    padding: 35px;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .main-content {
+    padding: 25px 18px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .topbar h1 {
+    font-size: 27px;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 35px;
+  }
+
+  .stat-card {
+    padding: 20px;
+  }
+
+  .library-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .library-header input {
+    width: 100%;
+  }
+
+  .book-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .book-cover {
+    height: 160px;
+  }
+
+  .book-form {
+    padding: 24px;
+  }
+}
+
+
+/* PÁGINA EM FORMATO HORIZONTAL - DESKTOP */
+
+@media (min-width: 1000px) {
+  .app {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  .main-content {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 45px 6%;
+  }
+
+  .topbar {
+    width: 100%;
+    margin-bottom: 35px;
+  }
+
+  .stats {
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 45px;
+  }
+
+  .stat-card {
+    min-height: 135px;
+  }
+
+  .library {
+    width: 100%;
+  }
+
+  .library-header {
+    width: 100%;
+  }
+
+  .book-grid {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .book-card {
+    display: block;
+    min-height: initial;
+  }
+
+  .book-cover {
+    width: 100%;
+    min-width: 0;
+    height: 150px;
+    min-height: 150px;
+  }
+}
+
+@media (min-width: 1500px) {
+  .main-content {
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+/* FAZER O SITE OCUPAR A TELA INTEIRA */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.main-content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 40px 45px;
+}
+
+.library,
+.stats,
+.topbar,
+.book-grid {
+  width: 100%;
+  max-width: none;
+}
