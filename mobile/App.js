@@ -25,8 +25,7 @@ import {
 } from "@expo-google-fonts/dm-sans";
 
 // ENDEREÇO DA API
-const API_URL =
-  "https://upgraded-space-guide-x5jv7wxp9r94cp9jq-3000.app.github.dev";
+const API_URL = process.env.EXPO_PUBLIC_API_URL;
 
 const STATUS_OPTIONS = ["Quero ler", "Lendo", "Concluído"];
 
