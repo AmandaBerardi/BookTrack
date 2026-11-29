@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "mobile",
+    "name": "BookTrack",
     "slug": "mobile",
+    "owner": "luizacremonezi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -15,13 +16,19 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.luizacremonezi.mobile"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f72f35db-66ba-4e6e-b0f1-2e7b7f3c9834"
+      }
+    }
   }
 }
